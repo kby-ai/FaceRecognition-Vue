@@ -1,44 +1,43 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/dev?id=7086930298279250852" target="_blank">
-    <img alt="" src="https://github-production-user-asset-6210df.s3.amazonaws.com/125717930/246971879-8ce757c3-90dc-438d-807f-3f3d29ddc064.png" width=500/>
+    <img alt="KBY-AI: face recognition, liveness detection, and ID verification SDKs" src="https://github-production-user-asset-6210df.s3.amazonaws.com/125717930/246971879-8ce757c3-90dc-438d-807f-3f3d29ddc064.png" width=500/>
   </a>  
 </p>
 
-# FaceRecognition-Vue
+# Free Open-Source Face Recognition Plugin for Vue
 
-### Our facial recognition algorithm is globally top-ranked by NIST in the FRVT 1:1 leaderboards. <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>  
-[🔗Latest NIST FRVT evaluation report 2024-12-20](https://pages.nist.gov/frvt/html/frvt11.html)  
+This repository provides a free, open-source face recognition plugin for Vue, developed by KBY-AI.
 
-![FRVT Sheet](https://github.com/user-attachments/assets/16b4cee2-3a91-453f-94e0-9e81262393d7)
+## Resources
 
-## 🔗 Quick Links
+- **Online demo:** [web.kby-ai.com](https://web.kby-ai.com)
+- **Documentation:** [KBY-AI Help Center](https://docs.kby-ai.com)
+- **Docker Hub:** [KBY-AI Docker images](https://hub.docker.com/u/kbyai)
+- **Hugging Face:** [KBY-AI on Hugging Face](https://huggingface.co/kby-ai)
+- **All products:** [KBY-AI product catalog](https://github.com/kby-ai/Product)
+- **KYC demo:** [KYC Verification Demo for Android](https://github.com/kby-ai/KYC-Verification-Demo-Android)
 
-- 🆔 **ID Document Liveness Detection (Linux):** [Try Here](https://web.kby-ai.com)   <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>
-- 🤗 **Hugging Face:** [Visit Here](https://huggingface.co/kby-ai)  
-- 📚 **Products & Resources:** [Browse Here](https://github.com/kby-ai/Product)  
-- 🛟 **Help Center:** [Read Here](https://docs.kby-ai.com)  
-- 💼 **KYC Verification Demo (Android):** [Check It Out](https://github.com/kby-ai/KYC-Verification-Demo-Android)  
-- 🙋‍♀️ **Docker Hub:** [Explore Here](https://hub.docker.com/u/kbyai)  
+## NIST FRTE Evaluation
 
-## 🧠 Overview
+KBY-AI's face recognition algorithm is ranked among the top performers in the NIST Face Recognition Technology Evaluation (FRTE) 1:1, formerly known as FRVT. See the [NIST FRTE 1:1 report](https://pages.nist.gov/frvt/html/frvt11.html).
 
-Explore our **completely free and open-source** facial recognition **Vue plugin**.
+![KBY-AI results in the NIST FRTE 1:1 evaluation, 2024-12-20](https://github.com/user-attachments/assets/16b4cee2-3a91-453f-94e0-9e81262393d7)
 
-## 📱 Try the App
+## Try the App
 
-### Available on Google Play:
+### Google Play
 
 <a href="https://play.google.com/store/apps/details?id=com.kbyai.facerecognition" target="_blank">
-  <img alt="Download on Google Play" src="https://user-images.githubusercontent.com/125717930/230804673-17c99e7d-6a21-4a64-8b9e-a465142da148.png" height="80"/>
+  <img alt="Get it on Google Play" src="https://user-images.githubusercontent.com/125717930/230804673-17c99e7d-6a21-4a64-8b9e-a465142da148.png" height="80"/>
 </a>
 
-## 🎥 Performance Demo
+## Performance Demo
 
-Watch a live performance demo of our app on YouTube:  
-You can visit our YouTube video [here](https://www.youtube.com/watch?v=HpDggnWsG1c) to see how well our demo app works.</br></br>
-[![Face Recognition Android](https://img.youtube.com/vi/HpDggnWsG1c/0.jpg)](https://www.youtube.com/watch?v=HpDggnWsG1c)
+Watch the [demo video on YouTube](https://www.youtube.com/watch?v=HpDggnWsG1c) to see it in action.
 
-## 🧰 How to Run
+[![Vue face recognition demo video](https://img.youtube.com/vi/HpDggnWsG1c/0.jpg)](https://www.youtube.com/watch?v=HpDggnWsG1c)
+
+## How to Run
 
 1. Install Node.js and npm:
    ```bash
@@ -46,12 +45,12 @@ You can visit our YouTube video [here](https://www.youtube.com/watch?v=HpDggnWsG
    node --version
    ```
 
-2. Install dependencies:
+2. Install the dependencies:
    ```bash
    npm install
    ```
 
-3. Copy the pre-trained model weights:
+3. Copy the pretrained model weights:
    ```bash
    node post-install.js
    ```
@@ -60,9 +59,12 @@ You can visit our YouTube video [here](https://www.youtube.com/watch?v=HpDggnWsG
    ```bash
    npm run dev
    ```
-## 📞 Support
 
-🧙`Email:` contact@kby-ai.com</br>
-🧙`Telegram:` [@kbyaisupport](https://t.me/kbyaisupport)</br>
-🧙`WhatsApp:` [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
-🧙`Discord:` [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
+## Contact
+
+For licensing, integration support, or custom development, contact the KBY-AI team:
+
+- **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)
+- **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)
+- **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)
+- **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)
